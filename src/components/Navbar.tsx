@@ -32,7 +32,7 @@ function Navbar() {
           <img
             src={logo}
             alt="Skyward Technologies Logo"
-            className="h-10 w-10 object-contain"
+            className="h-12 w-12 md:h-14 md:w-14 object-contain"
           />
 
           <div>

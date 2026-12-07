@@ -28,12 +28,12 @@ export default function Footer() {
                 <img
                   src={logo}
                   alt="Skyward Technologies Logo"
-                  className="w-16 h-16 object-contain"
+                  className="w-20 h-20 object-contain"
                 />
 
               </div>
 
-
+              <p className="text-lg font-bold tracking-tight text-white">Skyward Technologies</p>
             </div>
 
 
