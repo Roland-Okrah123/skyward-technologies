@@ -18,8 +18,16 @@ const pages: Record<string, { title: string; description: string }> = {
 export default function RouteMetadata() {
   const { pathname } = useLocation();
   useEffect(() => {
-    const detail = pathname.startsWith("/insights/") ? pathname.split("/").pop()?.replaceAll("-", " ") : pathname.startsWith("/products/") ? pathname.split("/").pop()?.replaceAll("-", " ") : undefined;
-    const fallback = detail ? { title: `${detail.replace(/\b\w/g, c => c.toUpperCase())} | Skyward Technologies`, description: `Learn about ${detail.replaceAll("-", " ")} from Skyward Technologies. Technology that moves businesses forward.` } : { title: "Page Not Found | Skyward Technologies", description: "The requested page could not be found." };
+    const products: Record<string, { title: string; description: string }> = {
+      operis: { title: "Operis Business Management Software | Skyward", description: "Operis is business management software in development by Skyward Technologies, intended to help businesses organise operational workflows. Capabilities are not yet advertised." },
+      eduos: { title: "EduOS School Management Software | Skyward", description: "EduOS is educational management software in development for schools and institutions. Explore its intended scope and current status from Skyward Technologies." },
+      corely: { title: "Corely Business Technology Tools | Skyward", description: "Corely is a planned collection of essential business technology tools from Skyward Technologies. Scope and functionality are being defined." },
+      ledgerly: { title: "Ledgerly Financial Tracking Software | Skyward", description: "Ledgerly is financial tracking software in development, intended to support financial organisation and visibility. Specific features are not yet verified for release." },
+      "skyward-scholar": { title: "Skyward Scholar Education Technology | Skyward", description: "Skyward Scholar is a planned education technology platform for learners, educators and institutions. Its scope is being explored by Skyward Technologies." },
+    };
+    const productId = pathname.startsWith("/products/") ? pathname.split("/").pop() ?? "" : "";
+    const detail = pathname.startsWith("/insights/") ? pathname.split("/").pop()?.replaceAll("-", " ") : undefined;
+    const fallback = products[productId] ?? (detail ? { title: `${detail.replace(/\b\w/g, c => c.toUpperCase())} | Skyward Technologies`, description: `Read about ${detail.replaceAll("-", " ")} from Skyward Technologies.` } : { title: "Page Not Found | Skyward Technologies", description: "The requested page could not be found." });
     const meta = pages[pathname] ?? fallback;
     document.title = meta.title;
     const setMeta = (selector: string, attr: string, value: string) => {

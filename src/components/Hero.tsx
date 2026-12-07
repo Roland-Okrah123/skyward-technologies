@@ -129,34 +129,27 @@ shadow-sm
 >
 
 
-              <h2 className="text-2xl font-bold text-gray-900">
+              <h2 className="text-2xl font-bold leading-tight tracking-normal text-gray-900">
 
                 SKYWARD TECHNOLOGIES
 
               </h2>
 
 
-              <div className="mt-6 space-y-4">
+              <div className="mt-6 flex flex-col gap-4">
 
 
-                <div className="
-px-6
-py-4
-bg-gray-50
-rounded-xl
-border
-border-gray-100
-">
+                <div className="w-full min-w-0 px-6 py-4 bg-gray-50 rounded-xl border border-gray-100 text-left leading-normal">
                   Software Development
                 </div>
 
 
-                <div className="p-4 bg-gray-50 rounded-xl">
+                <div className="w-full min-w-0 px-6 py-4 bg-gray-50 rounded-xl border border-gray-100 text-left leading-normal">
                   Business technology
                 </div>
 
 
-                <div className="p-4 bg-gray-50 rounded-xl">
+                <div className="w-full min-w-0 px-6 py-4 bg-gray-50 rounded-xl border border-gray-100 text-left leading-normal">
                   Education & commerce
                 </div>
 
