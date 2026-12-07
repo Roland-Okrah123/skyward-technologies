@@ -4,7 +4,7 @@ import { siteConfig } from "../config/siteConfig";
 
 export default function Footer() {
   return (
-    <footer className="bg-[#173b31] text-white w-full">
+    <footer className="bg-slate-950 text-white w-full">
 
       <div className="max-w-7xl mx-auto px-6 py-12">
 
@@ -45,7 +45,7 @@ export default function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Skyward Technologies on X"
-                className="text-slate-400 hover:text-amber-300"
+                className="text-slate-400 hover:text-blue-400"
               >
                 X
               </a>

@@ -36,7 +36,7 @@ function Navbar() {
           />
 
           <div>
-            <h1 className="text-xl font-bold text-emerald-800">
+            <h1 className="text-xl font-bold text-blue-700">
               Skyward
             </h1>
 
@@ -61,8 +61,8 @@ function Navbar() {
                 text-sm font-medium transition-all duration-300
                 ${
                   isActive
-                  ? "text-emerald-800"
-                  : "text-gray-600 hover:text-emerald-700"
+                  ? "text-blue-700"
+                  : "text-gray-600 hover:text-blue-600"
                 }
                 `
               }
@@ -76,13 +76,13 @@ function Navbar() {
             to="/contact"
             className="
             flex items-center gap-2
-            bg-emerald-800
+            bg-blue-700
             text-white
             px-5 py-2.5
             rounded-lg
             text-sm
             font-semibold
-            hover:bg-emerald-900
+            hover:bg-blue-800
             transition
             "
           >
@@ -139,7 +139,7 @@ function Navbar() {
                   block text-sm font-medium
                   ${
                     isActive
-                    ? "text-emerald-800"
+                    ? "text-blue-700"
                     : "text-gray-600"
                   }
                   `
@@ -161,7 +161,7 @@ function Navbar() {
               className="
               block
               text-center
-              bg-emerald-800
+              bg-blue-700
               text-white
               py-3
               rounded-lg

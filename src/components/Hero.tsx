@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import { getWhatsAppLink } from "../config/siteConfig";
 const Hero = () => {
   return (
-    <section className="min-h-[82vh] bg-[#f7f6ef] pt-28 pb-16">
+    <section className="min-h-[82vh] bg-white pt-28 pb-16">
 
       <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
 
@@ -11,17 +11,17 @@ const Hero = () => {
 
         <div>
 
-          <span className="inline-block px-4 py-2 bg-emerald-50 text-emerald-800 text-sm font-semibold tracking-wide">
+          <span className="inline-block px-4 py-2 bg-blue-100 text-blue-700 text-sm font-semibold tracking-wide">
             SKYWARD ASPIRATIONS
           </span>
 
 
-          <h1 className="mt-6 text-5xl md:text-6xl font-bold leading-tight text-[#18352d]">
+          <h1 className="mt-6 text-5xl md:text-6xl font-bold leading-tight text-slate-900">
 
             Software for
             <br />
 
-            <span className="text-emerald-700">
+            <span className="text-blue-600">
               meaningful progress.
             </span>
 
@@ -36,7 +36,7 @@ const Hero = () => {
           </p>
 
           <div className="mt-6 flex items-center gap-2 text-sm font-medium text-gray-500">
-            <span className="w-2 h-2 rounded-full bg-emerald-700" />
+            <span className="w-2 h-2 rounded-full bg-blue-600" />
             A Ghanaian technology company, building with purpose
           </div>
 
@@ -47,13 +47,13 @@ const Hero = () => {
   <Link
     to="/contact"
     className="
-    bg-emerald-800
+    bg-blue-700
     text-white
     px-8
     py-3
     rounded-xl
     font-semibold
-    hover:bg-emerald-900
+    hover:bg-blue-800
     transition
     "
   >
@@ -71,8 +71,8 @@ const Hero = () => {
     py-3
     rounded-xl
     font-semibold
-    hover:border-emerald-700
-    hover:text-emerald-700
+    hover:border-blue-600
+    hover:text-blue-600
     transition
     "
   >
@@ -113,7 +113,7 @@ const Hero = () => {
 
 
           <div className="
-          bg-[#174b3d]
+          bg-blue-700
           p-10
           shadow-2xl">
 
