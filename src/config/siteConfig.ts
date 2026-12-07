@@ -6,7 +6,6 @@
 export const siteConfig = {
   name: "Skyward Technologies",
   tagline: "Technology that moves businesses forward.",
-  philosophy: "Skyward Aspirations",
   domain: "https://skywardtechsystems.com",
 
   email: "support.skywardtechnologies@gmail.com",
@@ -21,6 +20,8 @@ export const siteConfig = {
   serviceArea: "Serving businesses and institutions in Ghana and beyond.",
 
   social: {
+    linkedin: "https://www.linkedin.com/in/okrah-roland-8486792aa",
+    github: "https://github.com/Roland-Okrah123",
     x: "https://x.com/roland_skyward",
     // facebook, instagram, tiktok: add here once real accounts exist
   },

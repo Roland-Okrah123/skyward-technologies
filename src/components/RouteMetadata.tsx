@@ -3,8 +3,8 @@ import { useLocation } from "react-router-dom";
 
 const base = "https://skywardtechsystems.com";
 const pages: Record<string, { title: string; description: string }> = {
-  "/": { title: "Skyward Technologies | Software Development in Ghana", description: "Custom business software, educational technology and e-commerce solutions from Ghana. SKYWARD ASPIRATIONS. Technology that moves businesses forward." },
-  "/about": { title: "About Skyward Technologies | SKYWARD ASPIRATIONS", description: "Learn about Skyward Technologies, our philosophy, approach and commitment to useful software for businesses and institutions." },
+  "/": { title: "Skyward Technologies | Software Development in Ghana", description: "Custom business software, educational technology and e-commerce solutions from Ghana. SKYWARD TECHNOLOGIES. Technology that moves businesses forward." },
+  "/about": { title: "About Skyward Technologies | SKYWARD TECHNOLOGIES", description: "Learn about Skyward Technologies, our philosophy, approach and commitment to useful software for businesses and institutions." },
   "/services": { title: "Software Development Services | Skyward Technologies", description: "Custom software development, business technology, educational technology, e-commerce and digital transformation services." },
   "/solutions": { title: "Business and Education Technology Solutions | Skyward", description: "Explore how Skyward Technologies approaches business management, education, e-commerce and digital transformation challenges." },
   "/products": { title: "Software Products | Skyward Technologies", description: "Meet Operis, EduOS, Corely, Ledgerly and Skyward Scholar, products in the Skyward Technologies ecosystem." },

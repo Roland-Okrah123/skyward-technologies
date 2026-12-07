@@ -12,7 +12,7 @@ const Hero = () => {
         <div>
 
           <span className="inline-block px-4 py-2 bg-blue-100 text-blue-700 text-sm font-semibold tracking-wide">
-            SKYWARD ASPIRATIONS
+            SKYWARD TECHNOLOGIES
           </span>
 
 
@@ -131,7 +131,7 @@ shadow-sm
 
               <h2 className="text-2xl font-bold text-gray-900">
 
-                SKYWARD ASPIRATIONS
+                SKYWARD TECHNOLOGIES
 
               </h2>
 

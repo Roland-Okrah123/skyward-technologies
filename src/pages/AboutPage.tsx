@@ -109,7 +109,7 @@ export default function AboutPage() {
 
       <section className="px-6 py-20 bg-blue-700 text-white">
         <div className="max-w-5xl mx-auto">
-          <p className="text-blue-100 font-semibold tracking-widest">SKYWARD ASPIRATIONS</p>
+          <p className="text-blue-100 font-semibold tracking-widest">SKYWARD TECHNOLOGIES</p>
           <h2 className="mt-5 text-3xl md:text-4xl font-bold">Technology that moves businesses forward.</h2>
           <p className="mt-5 text-blue-100 leading-relaxed">Our philosophy is to keep learning, improve with every build and create useful technology with lasting value. We work with businesses, entrepreneurs and institutions to turn operational needs into thoughtful software.</p>
         </div>
