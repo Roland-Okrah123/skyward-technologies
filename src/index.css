@@ -34,6 +34,24 @@ main h3 {
   line-height: 1.25;
 }
 
+main h2.hero-brand-heading {
+  font-size: clamp(1.75rem, 5.5vw, 3.75rem);
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+}
+
+main #products-heading {
+  font-size: clamp(2.5rem, 5vw, 3.75rem);
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+}
+
+main h3.product-card-title {
+  font-size: clamp(1.75rem, 2.4vw, 2.25rem);
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+}
+
 main p {
   line-height: 1.65;
 }

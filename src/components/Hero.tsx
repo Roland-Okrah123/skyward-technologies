@@ -9,7 +9,7 @@ const Hero = () => {
 
         {/* LEFT SIDE */}
 
-        <div>
+        <div className="min-w-0">
 
           <span className="inline-block px-4 py-2 bg-blue-100 text-blue-700 text-sm font-semibold tracking-wide">
             SKYWARD TECHNOLOGIES
@@ -109,7 +109,7 @@ const Hero = () => {
 
         {/* RIGHT SIDE VISUAL */}
 
-        <div className="relative">
+        <div className="relative min-w-0">
 
 
           <div className="
@@ -129,7 +129,7 @@ shadow-sm
 >
 
 
-              <h2 className="text-2xl font-bold leading-tight tracking-normal text-gray-900">
+              <h2 className="hero-brand-heading text-4xl md:text-5xl font-bold leading-tight tracking-tight text-gray-900">
 
                 SKYWARD TECHNOLOGIES
 
