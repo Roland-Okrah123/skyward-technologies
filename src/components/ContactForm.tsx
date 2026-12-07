@@ -7,12 +7,19 @@ export default function ContactForm() {
 
   const [status, setStatus] = useState<{ type: "success" | "error"; message: string } | null>(null);
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [startedAt] = useState(() => Date.now());
 
   const sendEmail = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
 
 
     if (!form.current) return;
+    const formData = new FormData(form.current);
+    if (String(formData.get("company_website") ?? "").trim()) return;
+    if (Date.now() - startedAt < 2500) {
+      setStatus({ type: "error", message: "Please take a moment to review your details, then try again." });
+      return;
+    }
 
     setIsSubmitting(true);
     setStatus(null);
@@ -27,14 +34,14 @@ emailjs.sendForm(
 )
     .then(() => {
 
-      setStatus({ type: "success", message: "Message sent successfully! We will contact you soon." });
+      setStatus({ type: "success", message: "Your request was accepted by our email service. We will follow up using the details you provided." });
 
       form.current?.reset();
 
     })
-   .catch((error) => {
+   .catch(() => {
 
-  console.error("EmailJS Error:", error);
+  console.error("Contact form submission failed.");
 
   setStatus({ type: "error", message: "Failed to send message. Please try again or reach us via WhatsApp." });
 
@@ -211,21 +218,25 @@ emailjs.sendForm(
       ">
 
 
-        <form
+  <form
   ref={form}
   onSubmit={sendEmail}
   className="space-y-5"
 >
+          <div aria-hidden="true" className="absolute -left-[10000px] h-px w-px overflow-hidden">
+            <label htmlFor="company_website">Leave this field empty</label>
+            <input id="company_website" name="company_website" type="text" tabIndex={-1} autoComplete="off" />
+          </div>
 
 
           <div>
 
-            <label className="block text-sm font-semibold text-slate-700 mb-2">
+            <label htmlFor="from_name" className="block text-sm font-semibold text-slate-700 mb-2">
               Full Name
             </label>
 
             <input
-  name="from_name"
+  id="from_name" name="from_name"
   type="text"
   required
   placeholder="Your name"
@@ -247,12 +258,12 @@ emailjs.sendForm(
 
           <div>
 
-            <label className="block text-sm font-semibold text-slate-700 mb-2">
+            <label htmlFor="from_email" className="block text-sm font-semibold text-slate-700 mb-2">
               Email Address
             </label>
 
             <input
-  name="from_email"
+  id="from_email" name="from_email"
   type="email"
   required
   placeholder="example@email.com"
@@ -275,12 +286,12 @@ emailjs.sendForm(
 
           <div>
 
-            <label className="block text-sm font-semibold text-slate-700 mb-2">
+            <label htmlFor="phone" className="block text-sm font-semibold text-slate-700 mb-2">
               Phone Number
             </label>
 
            <input
-              name="phone"
+              id="phone" name="phone"
               type="tel"
               required
               placeholder="+233"
@@ -303,13 +314,13 @@ emailjs.sendForm(
 
           <div>
 
-            <label className="block text-sm font-semibold text-slate-700 mb-2">
+            <label htmlFor="service" className="block text-sm font-semibold text-slate-700 mb-2">
               Service Needed
             </label>
 
 
             <select
-  name="service"
+  id="service" name="service"
   required
   defaultValue=""
   className="
@@ -377,13 +388,13 @@ emailjs.sendForm(
 
           <div>
 
-            <label className="block text-sm font-semibold text-slate-700 mb-2">
+            <label htmlFor="message" className="block text-sm font-semibold text-slate-700 mb-2">
               Project Details
             </label>
 
 
             <textarea
-              name="message"
+              id="message" name="message"
               rows={5}
               placeholder="Describe your project..."
               required
@@ -404,7 +415,7 @@ emailjs.sendForm(
           </div>
           {status && (
   <p
-    className={`text-center text-sm font-medium ${
+    role="status" aria-live="polite" className={`text-center text-sm font-medium ${
       status.type === "success" ? "text-green-600" : "text-red-600"
     }`}
   >

@@ -4,7 +4,7 @@ import { siteConfig } from "../config/siteConfig";
 
 export default function Footer() {
   return (
-    <footer className="bg-slate-950 text-white w-full">
+    <footer className="bg-[#173b31] text-white w-full">
 
       <div className="max-w-7xl mx-auto px-6 py-12">
 
@@ -31,10 +31,9 @@ export default function Footer() {
             </div>
 
 
-            <p className="text-slate-400 text-sm leading-relaxed max-w-xs">
-              {siteConfig.tagline} We design and build websites, business
-              systems, and mobile applications for organizations in{" "}
-              {siteConfig.location} and beyond.
+            <p className="text-slate-300 text-sm font-semibold tracking-wide">{siteConfig.philosophy.toUpperCase()}</p>
+            <p className="mt-2 text-slate-300 text-sm leading-relaxed max-w-xs">
+              {siteConfig.tagline} We develop software and digital solutions for businesses and institutions in {siteConfig.location} and beyond.
             </p>
 
 
@@ -42,24 +41,13 @@ export default function Footer() {
 
 
               <a
-                href={siteConfig.social.linkedin}
+                href={siteConfig.social.x}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Skyward Technologies on LinkedIn"
-                className="text-slate-400 hover:text-blue-400"
+                aria-label="Skyward Technologies on X"
+                className="text-slate-400 hover:text-amber-300"
               >
-                LinkedIn
-              </a>
-
-
-              <a
-                href={siteConfig.social.github}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Skyward Technologies on GitHub"
-                className="text-slate-400 hover:text-white"
-              >
-                GitHub
+                X
               </a>
 
 
@@ -104,7 +92,7 @@ export default function Footer() {
 
             <ul className="space-y-3 text-slate-300 text-sm">
               <li><Link to="/about" className="hover:text-white transition">About</Link></li>
-              <li><Link to="/products" className="hover:text-white transition">Portfolio</Link></li>
+              <li><Link to="/projects" className="hover:text-white transition">Projects</Link></li>
               <li><Link to="/insights" className="hover:text-white transition">Insights</Link></li>
               <li><Link to="/contact" className="hover:text-white transition">Contact</Link></li>
             </ul>
@@ -178,7 +166,7 @@ export default function Footer() {
 
 
 
-        <div className="border-t border-slate-800 mt-10 pt-5 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-slate-500">
+        <div className="border-t border-white/15 mt-10 pt-5 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-slate-300">
 
           <p>
             © {new Date().getFullYear()} {siteConfig.name}. All rights reserved.

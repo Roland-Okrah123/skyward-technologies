@@ -30,3 +30,15 @@ If you are developing a production application, we recommend enabling type-aware
 ```
 
 See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+# Customer reviews
+
+Review submissions use FormSubmit's AJAX endpoint and are delivered to
+`support.skywardtechnologies@gmail.com`. FormSubmit may require the mailbox
+owner to confirm its activation email after the first submission. Until that
+activation is complete, submissions may not be delivered.
+
+Submissions are not published automatically. After checking a review and
+getting the reviewer's permission, add it to `src/data/approvedReviews.ts`.
+Remove an entry from that array to unpublish it. Names Matina, Romeo,
+Livingstone and Tweneboah Koduah are not endorsements unless their own
+confirmed feedback is added after approval.

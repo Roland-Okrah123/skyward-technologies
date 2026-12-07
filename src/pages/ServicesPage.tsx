@@ -18,27 +18,26 @@ export default function ServicesPage() {
 
 
     {
-      title: "Website Development",
+      title: "E-commerce & Digital Platforms",
       description:
-        "We create modern, responsive, and high-performance websites that help organizations establish a strong digital presence.",
+        "We build commerce and customer-facing platforms that help organizations present their services, reach buyers and support digital transactions.",
       features: [
-        "Corporate websites",
-        "E-commerce platforms",
-        "Web applications",
-        "Landing pages",
+        "E-commerce experiences",
+        "Customer-facing web platforms",
+        "Business websites when they support a wider digital goal",
       ],
     },
 
 
     {
-      title: "Mobile Application Development",
+      title: "Digital Transformation",
       description:
-        "We build mobile solutions that allow businesses and organizations to connect with users anywhere.",
+        "We help teams assess workflows and adopt software that improves how information moves through their operations.",
       features: [
-        "Android applications",
-        "Mobile business solutions",
-        "User-friendly interfaces",
-        "Mobile integrations",
+        "Workflow and process review",
+        "Solution planning",
+        "Implementation support",
+        "Continuous improvement",
       ],
     },
 
@@ -70,14 +69,14 @@ export default function ServicesPage() {
 
 
     {
-      title: "AI & Automation",
+      title: "Software Consulting & Implementation",
       description:
-        "We integrate intelligent technologies to help organizations reduce repetitive work and make better decisions.",
+        "We work with organizations to clarify requirements, choose an appropriate approach and implement software around real needs.",
       features: [
-        "AI assistants",
-        "Workflow automation",
-        "Data analysis",
-        "Smart systems",
+        "Technical discovery",
+        "Implementation planning",
+        "Custom software delivery",
+        "Handover and support planning",
       ],
     },
 

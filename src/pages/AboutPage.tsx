@@ -1,5 +1,3 @@
-import FounderCard from "../components/FounderCard";
-import founderPhoto from "../assets/founder-roland.jpg";
 
 export default function AboutPage() {
   return (
@@ -109,33 +107,12 @@ export default function AboutPage() {
 
 
 
-      {/* Meet the Founder */}
-
-      <section className="px-6 py-20">
-
+      <section className="px-6 py-20 bg-[#174b3d] text-white">
         <div className="max-w-5xl mx-auto">
-
-          <div className="text-center max-w-2xl mx-auto mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-slate-900">
-              Meet The Founder
-            </h2>
-            <p className="mt-4 text-slate-600 leading-relaxed">
-              The person behind Skyward Technologies.
-            </p>
-          </div>
-
-          <FounderCard
-            name="Roland Okrah"
-            title="Founder & CEO"
-            bio="Roland founded Skyward Technologies to help businesses, schools, and organizations put reliable, modern software behind their day-to-day operations. He leads the design and development of every product Skyward builds, working closely with each client from first conversation to launch and beyond."
-            photoSrc={founderPhoto}
-            linkedin="https://www.linkedin.com/in/okrah-roland-8486792aa"
-            github="https://github.com/Roland-Okrah123"
-            x="https://x.com/roland_skyward"
-          />
-
+          <p className="text-emerald-200 font-semibold tracking-widest">SKYWARD ASPIRATIONS</p>
+          <h2 className="mt-5 text-3xl md:text-4xl font-bold">Technology that moves businesses forward.</h2>
+          <p className="mt-5 text-emerald-50 leading-relaxed">Our philosophy is to keep learning, improve with every build and create useful technology with lasting value. We work with businesses, entrepreneurs and institutions to turn operational needs into thoughtful software.</p>
         </div>
-
       </section>
 
 

@@ -1,74 +1,10 @@
-import { Link } from "react-router-dom";
+import { Link, useParams } from "react-router-dom";
 
-// Data structure ready for real posts. Add entries here once written —
-// the page will render them automatically instead of the empty state below.
-export interface InsightPost {
-  slug: string;
-  title: string;
-  excerpt: string;
-  date: string;
-}
+const articles = [
+ {slug:"digital-transformation",title:"Why Businesses Need Digital Transformation",date:"7 December 2026",summary:"Digital transformation is the deliberate improvement of how an organisation works through appropriate technology.",sections:[["Begin with the work, not the tool","Digital transformation is often described as adopting new technology. A more useful starting point is to examine how work currently gets done: where information is recorded, where decisions wait, and where staff repeat the same steps. The goal is to improve the process, with software serving that goal."],["Make information easier to use","When important records are spread across disconnected files and applications, teams can spend time reconciling details. A carefully chosen digital workflow can make information easier to capture, find and act on. The right design depends on the organisation’s size, responsibilities and existing systems."],["Change in manageable stages","A transformation effort does not have to begin with a large replacement project. Teams can map one workflow, agree on a measurable improvement, test a small change and learn from use. Training, ownership and ongoing maintenance are part of the work, not afterthoughts."],["Choose technology with purpose","Before investing, define the problem, the people affected, the data involved and what a better process would look like. Compare options against those needs, account for security and support, and review whether the change actually helps. Technology creates value when it makes a real task clearer or more dependable."]] },
+ {slug:"business-management-software",title:"The Importance of Business Management Software",date:"7 December 2026",summary:"Business software can help bring operational information and routine work into a more coherent system.",sections:[["A clearer view of day-to-day operations","Businesses rely on many connected activities: serving customers, recording transactions, tracking stock or coordinating staff. When information sits in separate places, it can be difficult to understand the current state of work. Management software can provide a shared place for agreed operational records."],["Consistency supports better decisions","A system only helps when people can record information consistently and trust how it is used. Clear definitions, appropriate access and straightforward workflows matter as much as screens and reports. Teams should decide what information is essential before configuring or building software."],["Fit the system to the operation","Every organisation has different processes. Some can use an existing product with modest configuration; others may need integrations or a custom system. Consider the current workflow, migration effort, staff training, ongoing support and how the solution can adapt as needs change."],["A practical selection checklist","List the decisions the software should support, identify who will use it, and map the information that must move between roles. Ask how data can be exported, how access is managed, what support is available and what the full operating cost will be. A good choice fits the business and can be maintained responsibly."]] },
+ {slug:"technology-in-education",title:"How Technology Is Transforming Education",date:"7 December 2026",summary:"Thoughtful education technology can support teaching and administration when it reflects the needs of learners and institutions.",sections:[["Technology should support learning","Digital tools can extend how educational materials are shared, how learners communicate and how educators organise resources. Their value depends on the learning goals and on whether students and teachers can use them reliably. A platform is not a substitute for good teaching or meaningful interaction."],["Administration is part of the experience","Institutions also manage enrolment, schedules, records and communication. Well-designed administrative tools can reduce duplicated entry and make routine information easier to access for authorised staff. Systems must respect privacy and fit institutional policies."],["Design for access and context","Connectivity, device availability, language, accessibility and digital confidence vary across communities. Education technology should account for those conditions, offer usable interfaces and provide a clear support path. Institutions should evaluate tools with the people who will use them."],["Evaluate outcomes carefully","Before adoption, define what challenge the tool is intended to address and how the institution will assess whether it helps. Consider data handling, accessibility, teacher preparation, ongoing costs and alternatives for learners who cannot use a particular channel. Sustainable technology is planned around people and context."]] },
+ {slug:"custom-vs-off-the-shelf",title:"Custom Software vs Off-the-Shelf Software",date:"7 December 2026",summary:"The best choice depends on how closely existing products fit your needs and what it will take to operate a custom solution.",sections:[["Understand the trade-off","Off-the-shelf software is designed for a broad market. It may offer a faster starting point and established support, but an organisation may need to adapt its processes to the product. Custom software is designed around agreed requirements, but entails discovery, development, testing and ongoing maintenance."],["When an existing product may fit","If your needs are common and a product meets them without excessive workarounds, purchasing and configuring it may be sensible. Review licensing, integration options, data export, security practices, support and the product’s long-term direction."],["When custom work may be justified","Custom development can be appropriate when an important workflow is distinct, existing tools cannot integrate adequately, or the organisation needs control over a particular experience. The business case should include build costs, hosting, maintenance, documentation, security updates and internal ownership."],["Make a decision with evidence","Document must-have requirements, useful improvements and constraints. Compare realistic options against the same criteria and include the cost of changing current processes. A short discovery or prototype can clarify uncertainty before a larger commitment. The aim is a maintainable solution that solves the actual problem."]] }
+];
 
-const posts: InsightPost[] = [];
-
-export default function Insights() {
-
-  return (
-
-    <main className="pt-28 px-6 pb-20 bg-white min-h-screen">
-
-      <div className="max-w-5xl mx-auto text-center">
-
-        <span className="inline-block bg-blue-100 text-blue-600 px-4 py-2 rounded-full text-sm font-semibold">
-          Insights
-        </span>
-
-        <h1 className="mt-6 text-4xl md:text-5xl font-extrabold text-slate-900">
-          Business Technology Insights
-        </h1>
-
-        <p className="mt-6 max-w-2xl mx-auto text-lg text-slate-600 leading-relaxed">
-          Practical articles on business software, automation, and digital
-          transformation — written for business owners, not just developers.
-        </p>
-
-      </div>
-
-      {posts.length === 0 ? (
-
-        <div className="max-w-2xl mx-auto text-center mt-16">
-          <p className="text-slate-500">
-            We're working on our first articles — check back soon, or
-            reach out directly if you have a question in the meantime.
-          </p>
-
-          <Link
-            to="/contact"
-            className="inline-block mt-6 text-blue-600 font-semibold hover:text-blue-700"
-          >
-            Talk To Us →
-          </Link>
-        </div>
-
-      ) : (
-
-        <div className="max-w-5xl mx-auto mt-16 grid md:grid-cols-2 gap-8">
-          {posts.map((post) => (
-            <article
-              key={post.slug}
-              className="rounded-2xl border border-slate-100 shadow-sm p-8"
-            >
-              <p className="text-sm text-slate-500">{post.date}</p>
-              <h2 className="mt-2 text-xl font-bold text-slate-900">{post.title}</h2>
-              <p className="mt-3 text-slate-600 leading-relaxed">{post.excerpt}</p>
-            </article>
-          ))}
-        </div>
-
-      )}
-
-    </main>
-
-  );
-
-}
+export default function Insights(){const {slug}=useParams();const article=articles.find(a=>a.slug===slug);if(slug&&article)return <main className="pt-28 pb-20 px-6 bg-[#f7f6ef] min-h-screen"><article className="max-w-3xl mx-auto"><Link to="/insights" className="text-emerald-800 underline">← All insights</Link><p className="mt-8 text-sm uppercase tracking-widest text-emerald-800">Skyward Technologies · {article.date}</p><h1 className="mt-4 text-4xl md:text-5xl font-bold text-[#18352d]">{article.title}</h1><p className="mt-6 text-xl text-slate-600">{article.summary}</p><div className="mt-10 space-y-8">{article.sections.map(([heading,body])=><section key={heading}><h2 className="text-2xl font-bold text-[#18352d]">{heading}</h2><p className="mt-3 text-slate-700 leading-8">{body}</p></section>)}</div><p className="mt-12 border-t pt-6 text-sm text-slate-600">SKYWARD ASPIRATIONS · Technology that moves businesses forward.</p></article></main>;return <main className="pt-28 pb-20 px-6 bg-[#f7f6ef] min-h-screen"><header className="max-w-5xl mx-auto"><p className="text-emerald-800 font-semibold tracking-widest">KNOWLEDGE FROM SKYWARD TECHNOLOGIES</p><h1 className="mt-4 text-4xl md:text-6xl font-bold text-[#18352d]">Business and technology insights</h1><p className="mt-5 text-lg text-slate-600 max-w-3xl">Practical perspectives for organisations making decisions about software, operations and education.</p></header><div className="max-w-5xl mx-auto mt-12 grid md:grid-cols-2 gap-5">{articles.map(a=><article key={a.slug} className="bg-white p-7"><p className="text-sm text-emerald-800">{a.date} · 5 min read</p><h2 className="mt-3 text-2xl font-bold text-[#18352d]"><Link to={`/insights/${a.slug}`}>{a.title}</Link></h2><p className="mt-3 text-slate-600 leading-relaxed">{a.summary}</p><Link className="inline-block mt-5 font-semibold text-emerald-800 underline" to={`/insights/${a.slug}`}>Read article →</Link></article>)}</div></main>}

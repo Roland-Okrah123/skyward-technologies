@@ -11,6 +11,7 @@ function Navbar() {
     { name: "Home", path: "/" },
     { name: "Services", path: "/services" },
     { name: "Products", path: "/products" },
+    { name: "Projects", path: "/projects" },
     { name: "Solutions", path: "/solutions" },
     { name: "About", path: "/about" },
     { name: "Contact", path: "/contact" },
@@ -35,7 +36,7 @@ function Navbar() {
           />
 
           <div>
-            <h1 className="text-xl font-bold text-blue-700">
+            <h1 className="text-xl font-bold text-emerald-800">
               Skyward
             </h1>
 
@@ -60,8 +61,8 @@ function Navbar() {
                 text-sm font-medium transition-all duration-300
                 ${
                   isActive
-                  ? "text-blue-700"
-                  : "text-gray-600 hover:text-blue-600"
+                  ? "text-emerald-800"
+                  : "text-gray-600 hover:text-emerald-700"
                 }
                 `
               }
@@ -75,13 +76,13 @@ function Navbar() {
             to="/contact"
             className="
             flex items-center gap-2
-            bg-blue-700
+            bg-emerald-800
             text-white
             px-5 py-2.5
             rounded-lg
             text-sm
             font-semibold
-            hover:bg-blue-800
+            hover:bg-emerald-900
             transition
             "
           >
@@ -97,7 +98,7 @@ function Navbar() {
 
         {/* Mobile Button */}
         <button
-          onClick={()=>setOpen(!open)}
+          onClick={()=>setOpen(!open)} aria-label={open ? "Close navigation menu" : "Open navigation menu"} aria-expanded={open}
           className="md:hidden text-blue-700"
         >
           {
@@ -138,7 +139,7 @@ function Navbar() {
                   block text-sm font-medium
                   ${
                     isActive
-                    ? "text-blue-700"
+                    ? "text-emerald-800"
                     : "text-gray-600"
                   }
                   `
@@ -160,7 +161,7 @@ function Navbar() {
               className="
               block
               text-center
-              bg-blue-700
+              bg-emerald-800
               text-white
               py-3
               rounded-lg

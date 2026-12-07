@@ -16,6 +16,8 @@ import Insights from "./pages/Insights";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
 import TermsOfService from "./pages/TermsOfService";
 import NotFound from "./pages/NotFound";
+import ProjectsPage from "./pages/ProjectsPage";
+import RouteMetadata from "./components/RouteMetadata";
 
 
 function App() {
@@ -23,12 +25,14 @@ function App() {
   return (
     <>
       <ScrollToTop />
+      <RouteMetadata />
 
       <Navbar />
 
       <Routes>
 
         <Route path="/" element={<Home />} />
+        <Route path="/projects" element={<ProjectsPage />} />
 
         <Route 
           path="/services" 
@@ -64,6 +68,7 @@ function App() {
           path="/insights"
           element={<Insights />}
         />
+        <Route path="/insights/:slug" element={<Insights />} />
 
         <Route
           path="/privacy-policy"

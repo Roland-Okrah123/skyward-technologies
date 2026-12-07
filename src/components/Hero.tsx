@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import { getWhatsAppLink } from "../config/siteConfig";
 const Hero = () => {
   return (
-    <section className="min-h-screen bg-white pt-28">
+    <section className="min-h-[82vh] bg-[#f7f6ef] pt-28 pb-16">
 
       <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
 
@@ -11,18 +11,18 @@ const Hero = () => {
 
         <div>
 
-          <span className="inline-block px-4 py-2 rounded-full bg-blue-50 text-blue-600 text-sm font-semibold">
-            Innovative Digital Solutions
+          <span className="inline-block px-4 py-2 bg-emerald-50 text-emerald-800 text-sm font-semibold tracking-wide">
+            SKYWARD ASPIRATIONS
           </span>
 
 
-          <h1 className="mt-6 text-5xl md:text-6xl font-bold leading-tight text-gray-900">
+          <h1 className="mt-6 text-5xl md:text-6xl font-bold leading-tight text-[#18352d]">
 
-            Building Technology
+            Software for
             <br />
 
-            <span className="text-blue-600">
-              That Moves Businesses Forward
+            <span className="text-emerald-700">
+              meaningful progress.
             </span>
 
           </h1>
@@ -30,16 +30,14 @@ const Hero = () => {
 
           <p className="mt-6 text-lg text-gray-600 max-w-xl">
 
-            Skyward Technologies designs modern software solutions,
-            business systems, and digital platforms that empower
-            organizations — from Ghana to the rest of the world — to
-            work smarter and grow faster.
+            We design and build custom software, business systems and digital products
+            that help businesses and institutions solve practical problems and work better.
 
           </p>
 
           <div className="mt-6 flex items-center gap-2 text-sm font-medium text-gray-500">
-            <span className="w-2 h-2 rounded-full bg-blue-600" />
-            Proudly built in Ghana, serving clients worldwide
+            <span className="w-2 h-2 rounded-full bg-emerald-700" />
+            A Ghanaian technology company, building with purpose
           </div>
 
 
@@ -49,13 +47,13 @@ const Hero = () => {
   <Link
     to="/contact"
     className="
-    bg-blue-600
+    bg-emerald-800
     text-white
     px-8
     py-3
     rounded-xl
     font-semibold
-    hover:bg-blue-700
+    hover:bg-emerald-900
     transition
     "
   >
@@ -73,8 +71,8 @@ const Hero = () => {
     py-3
     rounded-xl
     font-semibold
-    hover:border-blue-600
-    hover:text-blue-600
+    hover:border-emerald-700
+    hover:text-emerald-700
     transition
     "
   >
@@ -115,10 +113,7 @@ const Hero = () => {
 
 
           <div className="
-          bg-gradient-to-br
-          from-blue-600
-          to-blue-400
-          rounded-3xl
+          bg-[#174b3d]
           p-10
           shadow-2xl">
 
@@ -136,7 +131,7 @@ shadow-sm
 
               <h2 className="text-2xl font-bold text-gray-900">
 
-                Digital Innovation
+                SKYWARD ASPIRATIONS
 
               </h2>
 
@@ -157,12 +152,12 @@ border-gray-100
 
 
                 <div className="p-4 bg-gray-50 rounded-xl">
-                  AI & Automation
+                  Business technology
                 </div>
 
 
                 <div className="p-4 bg-gray-50 rounded-xl">
-                  Business Systems
+                  Education & commerce
                 </div>
 
 
