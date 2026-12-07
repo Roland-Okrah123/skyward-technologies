@@ -25,9 +25,16 @@ export default function RouteMetadata() {
       ledgerly: { title: "Ledgerly Financial Tracking Software | Skyward", description: "Ledgerly is financial tracking software in development, intended to support financial organisation and visibility. Specific features are not yet verified for release." },
       "skyward-scholar": { title: "Skyward Scholar Education Technology | Skyward", description: "Skyward Scholar is a planned education technology platform for learners, educators and institutions. Its scope is being explored by Skyward Technologies." },
     };
+    const insights: Record<string, { title: string; description: string }> = {
+      "digital-transformation": { title: "Why Businesses Need Digital Transformation | Skyward", description: "Understand how businesses can improve processes, information flow and service through deliberate digital transformation planning." },
+      "business-management-software": { title: "The Importance of Business Management Software | Skyward", description: "Learn how business management software can support more coherent operational records, workflows and decision making." },
+      "technology-in-education": { title: "How Technology Is Transforming Education | Skyward", description: "Explore practical ways education technology can support learning and institutional administration when designed around its users." },
+      "custom-vs-off-the-shelf": { title: "Custom Software vs Off-the-Shelf Software | Skyward", description: "Compare custom software and off-the-shelf products using requirements, fit, operating costs and long-term support." },
+    };
     const productId = pathname.startsWith("/products/") ? pathname.split("/").pop() ?? "" : "";
-    const detail = pathname.startsWith("/insights/") ? pathname.split("/").pop()?.replaceAll("-", " ") : undefined;
-    const fallback = products[productId] ?? (detail ? { title: `${detail.replace(/\b\w/g, c => c.toUpperCase())} | Skyward Technologies`, description: `Read about ${detail.replaceAll("-", " ")} from Skyward Technologies.` } : { title: "Page Not Found | Skyward Technologies", description: "The requested page could not be found." });
+    const insightId = pathname.startsWith("/insights/") ? pathname.split("/").pop() ?? "" : "";
+    const detail = insightId.replaceAll("-", " ");
+    const fallback = products[productId] ?? insights[insightId] ?? (detail ? { title: `${detail.replace(/\b\w/g, c => c.toUpperCase())} | Skyward Technologies`, description: `Read about ${detail} from Skyward Technologies.` } : { title: "Page Not Found | Skyward Technologies", description: "The requested page could not be found." });
     const meta = pages[pathname] ?? fallback;
     document.title = meta.title;
     const setMeta = (selector: string, attr: string, value: string) => {

@@ -2,9 +2,9 @@ import { Link } from "react-router-dom";
 
 const projects = [
   { name: "GirlCare", category: "E-commerce", status: "Live project", description: "An online commerce project developed by Skyward Technologies. The supplied live URL can be visited to review the customer-facing storefront; repository evidence for back-office capabilities and technology stack was not available for this audit.", href: "https://shopgirlcare.com" },
-  { name: "Skyward Business Suite", category: "Business software", status: "Product direction", description: "A Skyward product initiative focused on business management software. Its implementation was not present in this website repository, so specific features and release status are not claimed." },
-  { name: "Skyward EduOS", category: "Education technology", status: "Product direction", description: "A Skyward product initiative for educational technology. Implementation details were not present in this repository; capabilities and availability are not asserted." },
-  { name: "Skyward Essentials", category: "Digital product", status: "Product direction", description: "A product in the Skyward ecosystem. Public implementation details were not available in this repository, so no feature claims are made." },
+  { name: "Operis", category: "Business management software", status: "In development", description: "A Skyward Technologies product in development for business management. Specific features and availability are not yet confirmed." },
+  { name: "EduOS", category: "Educational management software", status: "In development", description: "A Skyward Technologies educational management product in development. Current functions and availability have not been verified for release." },
+  { name: "Corely", category: "Essential business technology tools", status: "Planned", description: "A planned Skyward Technologies product direction. Scope and capabilities are still being defined." },
 ];
 
 export default function ProjectsPage() {

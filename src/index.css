@@ -11,13 +11,31 @@ body {
   line-height: 1.5;
 }
 
-/* Keep headings consistent with the site's existing Inter/Arial hero type. */
-h1,
-h2,
-h3 {
+/* Shared type scale: the homepage hero sets the visual standard. */
+main h1,
+main h2,
+main h3 {
   font-family: Inter, Arial, sans-serif;
   font-weight: 700;
+}
+
+main h1 {
+  font-size: clamp(2.5rem, 5vw, 3.75rem);
+  line-height: 1.08;
+}
+
+main h2 {
+  font-size: clamp(1.75rem, 3.6vw, 2.5rem);
   line-height: 1.15;
+}
+
+main h3 {
+  font-size: clamp(1.25rem, 2.2vw, 1.5rem);
+  line-height: 1.25;
+}
+
+main p {
+  line-height: 1.65;
 }
 
 button,

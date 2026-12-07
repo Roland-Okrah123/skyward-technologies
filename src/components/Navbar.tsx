@@ -50,7 +50,7 @@ function Navbar() {
 
 
         {/* Desktop Menu */}
-        <div className="hidden md:flex items-center gap-8">
+        <div className="hidden lg:flex items-center gap-8">
 
           {navLinks.map((link)=>(
             <NavLink
@@ -99,7 +99,7 @@ function Navbar() {
         {/* Mobile Button */}
         <button
           onClick={()=>setOpen(!open)} aria-label={open ? "Close navigation menu" : "Open navigation menu"} aria-expanded={open}
-          className="md:hidden text-blue-700"
+          className="lg:hidden text-blue-700"
         >
           {
             open 
@@ -118,7 +118,7 @@ function Navbar() {
         open && (
 
           <div className="
-          md:hidden
+          lg:hidden
           bg-white
           border-t
           px-6

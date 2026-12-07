@@ -4,7 +4,7 @@ const Hero = () => {
   return (
     <section className="min-h-[82vh] bg-white pt-28 pb-16">
 
-      <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+      <div className="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
 
 
         {/* LEFT SIDE */}
@@ -63,7 +63,7 @@ const Hero = () => {
 
 
   <Link
-    to="/products"
+    to="/solutions"
     className="
     border
     border-gray-300
@@ -114,7 +114,7 @@ const Hero = () => {
 
           <div className="
           bg-blue-700
-          p-10
+          p-6 lg:p-10
           shadow-2xl">
 
 
@@ -122,8 +122,8 @@ const Hero = () => {
 className="
 bg-white
 rounded-2xl
-px-10
-py-8
+px-6 lg:px-10
+py-6 lg:py-8
 shadow-sm
 "
 >
