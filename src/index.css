@@ -35,7 +35,8 @@ main h3 {
 }
 
 main h2.hero-brand-heading {
-  font-size: clamp(1.75rem, 5.5vw, 3.75rem);
+  /* Keep the brand heading proportional to the available hero-panel width. */
+  font-size: clamp(1.5rem, 4vw, 3rem);
   line-height: 1.05;
   letter-spacing: -0.025em;
 }
