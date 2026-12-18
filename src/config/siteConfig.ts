@@ -16,7 +16,6 @@ export const siteConfig = {
   whatsappDefaultMessage:
     "Hi Skyward Technologies, I'd like to discuss a project.",
 
-  location: "Sunyani, Ghana",
   serviceArea: "Serving businesses and institutions in Ghana and beyond.",
 
   social: {
