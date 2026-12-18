@@ -4,7 +4,6 @@ import { Menu, X, ArrowRight } from "lucide-react";
 import logo from "../assets/logo.png";
 
 function Navbar() {
-
   const [open, setOpen] = useState(false);
 
   const navLinks = [
@@ -17,170 +16,76 @@ function Navbar() {
     { name: "Contact", path: "/contact" },
   ];
 
-
   return (
-    <nav className="fixed top-0 left-0 w-full z-50 bg-white/90 backdrop-blur-md shadow-sm">
-
-      <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
-
-
-        {/* Logo */}
-        <NavLink 
-          to="/"
-          className="flex items-center gap-3"
-        >
+    <nav className="fixed top-0 left-0 w-full z-50 bg-white/95 backdrop-blur-md shadow-sm">
+      <div className="max-w-7xl mx-auto px-5 md:px-6 py-3 md:py-4 flex items-center justify-between gap-5">
+        <NavLink to="/" className="flex items-center gap-3 shrink-0" aria-label="Skyward Technologies home">
           <img
             src={logo}
             alt="Skyward Technologies Logo"
-            className="h-12 w-12 md:h-14 md:w-14 object-contain"
+            className="h-16 w-16 md:h-20 md:w-20 object-contain"
           />
-
-          <div>
-            <h1 className="text-xl font-bold text-blue-700">
-              Skyward
-            </h1>
-
-            <p className="text-xs text-gray-500 -mt-1">
-              Technologies
-            </p>
+          <div className="leading-tight">
+            <p className="text-2xl md:text-3xl font-bold tracking-tight text-blue-700">Skyward</p>
+            <p className="text-sm md:text-base text-gray-600">Technologies</p>
           </div>
-
         </NavLink>
 
-
-
-        {/* Desktop Menu */}
-        <div className="hidden lg:flex items-center gap-8">
-
-          {navLinks.map((link)=>(
+        <div className="hidden lg:flex items-center gap-6 xl:gap-8">
+          {navLinks.map((link) => (
             <NavLink
               key={link.name}
               to={link.path}
-              className={({isActive}) =>
-                `
-                text-sm font-medium transition-all duration-300
-                ${
-                  isActive
-                  ? "text-blue-700"
-                  : "text-gray-600 hover:text-blue-600"
-                }
-                `
+              className={({ isActive }) =>
+                `text-base font-medium transition-colors duration-200 ${isActive ? "text-blue-700" : "text-gray-600 hover:text-blue-600"}`
               }
             >
               {link.name}
             </NavLink>
           ))}
-
-
           <NavLink
             to="/contact"
-            className="
-            flex items-center gap-2
-            bg-blue-700
-            text-white
-            px-5 py-2.5
-            rounded-lg
-            text-sm
-            font-semibold
-            hover:bg-blue-800
-            transition
-            "
+            className="flex items-center gap-2 bg-blue-700 text-white px-5 py-3 rounded-lg text-base font-semibold hover:bg-blue-800 transition shrink-0"
           >
-            Get Started
-            <ArrowRight size={16}/>
+            Get Started <ArrowRight size={18} />
           </NavLink>
-
-
         </div>
 
-
-
-
-        {/* Mobile Button */}
         <button
-          onClick={()=>setOpen(!open)} aria-label={open ? "Close navigation menu" : "Open navigation menu"} aria-expanded={open}
-          className="lg:hidden text-blue-700"
+          onClick={() => setOpen(!open)}
+          aria-label={open ? "Close navigation menu" : "Open navigation menu"}
+          aria-expanded={open}
+          className="lg:hidden text-blue-700 p-2"
         >
-          {
-            open 
-            ? <X size={28}/>
-            : <Menu size={28}/>
-          }
-
+          {open ? <X size={28} /> : <Menu size={28} />}
         </button>
-
       </div>
 
-
-
-      {/* Mobile Menu */}
-      {
-        open && (
-
-          <div className="
-          lg:hidden
-          bg-white
-          border-t
-          px-6
-          py-6
-          space-y-5
-          ">
-
-
-            {
-              navLinks.map((link)=>(
-
-                <NavLink
-                  key={link.name}
-                  to={link.path}
-                  onClick={()=>setOpen(false)}
-                  className={({isActive})=>
-                  `
-                  block text-sm font-medium
-                  ${
-                    isActive
-                    ? "text-blue-700"
-                    : "text-gray-600"
-                  }
-                  `
-                  }
-                >
-
-                  {link.name}
-
-                </NavLink>
-
-              ))
-            }
-
-
-
+      {open && (
+        <div className="lg:hidden bg-white border-t px-6 py-6 space-y-5 shadow-md">
+          {navLinks.map((link) => (
             <NavLink
-              to="/contact"
-              onClick={()=>setOpen(false)}
-              className="
-              block
-              text-center
-              bg-blue-700
-              text-white
-              py-3
-              rounded-lg
-              font-semibold
-              "
+              key={link.name}
+              to={link.path}
+              onClick={() => setOpen(false)}
+              className={({ isActive }) =>
+                `block text-base font-medium ${isActive ? "text-blue-700" : "text-gray-600"}`
+              }
             >
-              Get Started
+              {link.name}
             </NavLink>
-
-
-          </div>
-
-        )
-      }
-
-
+          ))}
+          <NavLink
+            to="/contact"
+            onClick={() => setOpen(false)}
+            className="block text-center bg-blue-700 text-white py-3 rounded-lg font-semibold"
+          >
+            Get Started
+          </NavLink>
+        </div>
+      )}
     </nav>
   );
 }
-
 
 export default Navbar;
